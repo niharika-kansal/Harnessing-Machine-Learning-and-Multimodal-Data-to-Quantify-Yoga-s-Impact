@@ -234,16 +234,16 @@ This single rule, from a depth-3 decision tree surrogate, reproduces ExtraTrees'
 <td align="center"><b>SHAP Feature Importance</b></td>
 </tr>
 <tr>
-<td><img src="outputs/signal_processing/psr2d_state_comparison.png" width="400"/></td>
-<td><img src="outputs/xai/shap_bar_ExtraTrees.png" width="400"/></td>
+<td><img src="outputs_multiparticipant_v7/xai/psr2d_state_comparison.png" width="400"/></td>
+<td><img src="outputs_multiparticipant_v7/xai/shap_bar_ExtraTrees.png" width="400"/></td>
 </tr>
 <tr>
 <td align="center"><b>LOPO Per-Participant Accuracy</b></td>
 <td align="center"><b>SHAP Beeswarm</b></td>
 </tr>
 <tr>
-<td><img src="outputs/models/lopo_per_participant_accuracy.png" width="400"/></td>
-<td><img src="outputs/xai/shap_beeswarm_ExtraTrees.png" width="400"/></td>
+<td><img src="outputs_multiparticipant_v7/xai/lopo_per_participant_accuracy.png" width="400"/></td>
+<td><img src="outputs_multiparticipant_v7/xai/shap_beeswarm_ExtraTrees.png" width="400"/></td>
 </tr>
 </table>
 
