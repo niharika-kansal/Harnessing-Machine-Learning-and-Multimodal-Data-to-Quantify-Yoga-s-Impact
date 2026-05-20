@@ -1,0 +1,7 @@
+model,accuracy,macro_f1
+ExtraTrees,0.979,0.978
+GradientBoosting,0.979,0.975
+KNN,0.938,0.924
+LogisticRegression,0.938,0.924
+RandomForest,0.979,0.978
+SVM,0.866,0.837

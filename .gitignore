@@ -1,0 +1,14 @@
+# Ignore datasets inside participant folders
+Akshat/
+Moyukh/
+Namay/
+Shaurya/
+
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore virtual environment
+venv/
+.env

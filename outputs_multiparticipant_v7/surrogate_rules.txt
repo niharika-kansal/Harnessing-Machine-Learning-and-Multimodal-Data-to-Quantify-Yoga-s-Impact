@@ -1,0 +1,10 @@
+Decision Tree Surrogate Rules
+Fidelity to ExtraTrees: 1.000
+
+|--- α Ellipse Area <= -0.14
+|   |--- θ IQR Euclidean <= -1.43
+|   |   |--- class: 0
+|   |--- θ IQR Euclidean >  -1.43
+|   |   |--- class: 0
+|--- α Ellipse Area >  -0.14
+|   |--- class: 1
